@@ -1,0 +1,21 @@
+{
+  "name": "api-boolean-field-doctor",
+  "version": "0.1.0",
+  "description": "CLI checker for API boolean field documentation quality.",
+  "type": "module",
+  "bin": {
+    "api-boolean-field-doctor": "bin/api-boolean-field-doctor.js"
+  },
+  "scripts": {
+    "check": "node --test && node bin/api-boolean-field-doctor.js examples/good.md --min-score 90 && node bin/api-boolean-field-doctor.js examples/bad.md --min-score 90 --expect-fail",
+    "test": "node --test"
+  },
+  "keywords": ["api", "boolean", "json", "developer-experience", "documentation", "cli"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "files": ["bin/", "src/", "examples/", "docs/", "assets/", "README.md", "LICENSE", "CHANGELOG.md"],
+  "repository": { "type": "git", "url": "git+https://github.com/funnyhcat-dotcom/api-boolean-field-doctor.git" },
+  "bugs": { "url": "https://github.com/funnyhcat-dotcom/api-boolean-field-doctor/issues" },
+  "homepage": "https://github.com/funnyhcat-dotcom/api-boolean-field-doctor#readme"
+}
